@@ -1,0 +1,1 @@
+I have implemented functionalities like generating hex number randomly and process it to get page number from it, added dynamic drop-down box, storing the parameters selected by user to use it in run time, adding text in run time based on parameters selected by user and fixed some errors. I am currently implemening algorithms for replacement policy.
